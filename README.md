@@ -1,2 +1,1 @@
-# About-Me
-My First README
+Meet Paul Adebayo, a statistician with about 10 years of experience. Over time, his passion for data science has grown, and he now focuses on helping teachers become better at what they do. Through a professional system he built for teaching, Paul has helped raise teacher performance from 60% to 80%. If you want to make better decisions in the classroom using data, he is the person to talk to.
